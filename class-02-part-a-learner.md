@@ -4,6 +4,8 @@ Follow these steps on your own laptop. By the end, you'll have a new CAP project
 
 You need no SAP or coding background. Every new word gets a one-line explanation.
 
+**Class 2 has two sessions.** Class 2a: how tables link (Excel), then this sample project, then Part B Concepts 2 to 5. Class 2b: Part B Concepts 6 to 11, then Part C: the final project, recap and homework.
+
 **What you'll do**
 
 | Step | What you build |
@@ -399,6 +401,35 @@ Click **Send Request** above each one. No link? Install the REST Client extensio
 | A5 | 200 OK | ORD-2026-001 with `"status": "Confirmed"`. Only the fields you send change |
 | A6 | 204 No Content | An empty answer. The order is gone |
 
+### Requests that follow the links (associations)
+
+Our three entities are linked: an order points to its customer, and each item points to its order. `$expand` follows a link and puts the linked records inside the answer. Add these at the end of `test.http`:
+
+```http
+### L1. Managed to-one, and to-many: an order with its customer and its items
+GET {{service}}/Orders(a0000000-0000-4000-8000-000000000001)?$select=orderNo&$expand=customer($select=name),items($select=product,quantity)
+
+### L2. Unmanaged to-many: a customer with all its orders
+GET {{service}}/Customers(c0000000-0000-4000-8000-000000000001)?$select=name&$expand=orders($select=orderNo)
+
+### L3. Two links in a row: an item, its order, and that order's customer
+GET {{service}}/OrderItems(d0000000-0000-4000-8000-000000000003)?$select=product&$expand=order($select=orderNo;$expand=customer($select=name))
+
+### L4. The foreign key column itself: the items of order 001
+GET {{service}}/OrderItems?$filter=order_ID eq a0000000-0000-4000-8000-000000000001&$select=product
+```
+
+**Expected results** (tested with cds 10.2)
+
+| Request | Status | What you see | How CAP found it |
+| --- | --- | --- | --- |
+| L1 | 200 OK | ORD-2026-001, Acme Corp, then Wireless Keyboard (5) and Ergonomic Mouse (10) | `customer`: reads `customer_ID` in the order, finds that customer. `items`: searches OrderItems where `order_ID` is this order |
+| L2 | 200 OK | Acme Corp with ORD-2026-001 and ORD-2026-003 | Searches Orders where `customer_ID` is Acme's ID. That's the `on orders.customer = $self` condition |
+| L3 | 200 OK | Office Chair, ORD-2026-002, Global Logistics | Follows `order_ID`, then `customer_ID`. A `;` separates options inside brackets |
+| L4 | 200 OK | Wireless Keyboard and Ergonomic Mouse | No link followed. It filters on the `order_ID` column directly |
+
+`$select` keeps the answers short: only the fields you name, plus the key.
+
 ### Status codes you'll see today
 
 | Code | Name | Meaning |
@@ -500,6 +531,7 @@ sales-order-items/
 - [ ] `cds watch` runs with no errors
 - [ ] The browser shows 5 customers, 10 orders, and 2 items in each order
 - [ ] A1 to A6 in `test.http` give 200, 200, 200, 201, 200 and 204
+- [ ] L1 to L4 show the linked records
 - [ ] Your own A7 and A8 work
 
 **Screenshot for the group:** the answer of request A4 (201 Created), with the new order's `ID` and `createdAt`.

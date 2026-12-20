@@ -1,26 +1,19 @@
-# Class 6: Actions and functions, learner guides
+# SAP CAP live classes: guides and assignments
 
-**Project:** P4 Expense Claims (`expense-claims`) · **Money:** INR · **Tested:** 19 Dec 2026, `@sap/cds` 10.2.3. CAP 10 needs Node.js 22.12 or newer (Node.js 24 recommended).
+Each class has its own folder. Work through the files in order.
 
-**Today's big idea: a status is not a field you edit. It changes only through business steps (actions).**
+| Class | Topic | Project | Folder |
+| --- | --- | --- | --- |
+| 1 | Your first CAP app | P1 Customer Sales (assignment) | [class-01](class-01/) |
+| 2 | Better data models: associations and compositions | Customers and orders; weekday practice | [class-02](class-02/) |
+| 3 | Reports for the manager: services, views, OData | `sales-reports` | [class-03](class-03/) |
+| 4 | A Fiori app, with draft | `helpdesk`; weekday homework for Classes 3 and 4 | [class-04](class-04/) |
+| 5 | JavaScript and Node.js for CAP | P4 Expense Claims (`expense-claims`) | [class-05](class-05/) |
 
-Work through the guides in order. Each one ends with a link to the next.
+## What's in each folder
 
-| Topic | Guide |
-| --- | --- |
-| 0 | [The starter project (end of Class 5, Topic 8)](00-starter-project.md) |
-| 1 | [Recap, the handlers we built in Class 5](01-recap-handlers.md) |
-| 2 | [Code that fills in values, submit date and total](02-submit-date-and-total.md) |
-| 3 | [The pain, approving a claim with PATCH](03-the-pain-approve-by-patch.md) |
-| 4 | [CRUD, actions and functions](04-crud-actions-functions.md) |
-| 5 | [Our first action, approve()](05-first-action-approve.md) |
-| 6 | [An action with a parameter, reject(reason)](06-reject-with-reason.md) |
-| 7 | [Submit as an action, and lock the status](07-submit-action-lock-status.md) |
-| 8 | [A function, remainingLimit()](08-function-remaining-limit.md) |
-| 9 | [Buttons in Fiori, Submit, Approve, Reject](09-fiori-buttons.md) |
-| 10 | [Show a button only when it makes sense](10-buttons-when-they-make-sense.md) |
-| 11 | [One hole left, who is clicking? (teaser for Class 7)](11-who-is-clicking.md) |
-
-**Start here:** [Topic 0: The starter project (end of Class 5, Topic 8)](00-starter-project.md)
-
-> The full code of `srv/claim-service.js` is shown at the end of Topics 2, 5, 6, 7 and 8. If something breaks, compare your file with the latest one.
+- **class-01:** [P1 Customer Sales assignment](class-01/p1-customer-sales-assignment.md)
+- **class-02:** [Part A](class-02/part-a-learner.md) · [Part B](class-02/part-b-learner.md) · [Weekday practice](class-02/weekday-practice.md) · [Associations and compositions tables (Excel)](class-02/associations-compositions-tables.xlsx)
+- **class-03:** [Part 1](class-03/part-1-learner.md) · [Part 2](class-03/part-2-learner.md) · [Part 3](class-03/part-3-learner.md) · [Part 4](class-03/part-4-learner.md)
+- **class-04:** [Part 1](class-04/part-1-fresh-project.md) · [Part 2](class-04/part-2-generate-the-fiori-app.md) · [Part 3](class-04/part-3-list-page.md) · [Part 4](class-04/part-4-object-page.md) · [Part 5](class-04/part-5-labels-and-colours.md) · [Part 6](class-04/part-6-value-help-and-draft.md) · [Weekday homework, Classes 3 and 4](class-04/weekday-homework-classes-3-4.md)
+- **class-05:** [All topics](class-05/README.md)

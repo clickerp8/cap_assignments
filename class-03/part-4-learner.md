@@ -284,4 +284,4 @@ WHERE o_0.status <> 'Cancelled';
 
 ---
 
-Next: [Part 5](class-03-part-5-learner.md): $apply, the final project, homework and glossary (Concept 6 and Part C).
+Next: [Part 5](part-5-learner.md): $apply, the final project, homework and glossary (Concept 6 and Part C).

@@ -21,6 +21,7 @@ One project per class, written as a request from a business user. No step-by-ste
 | 3 | [The hotel manager's reports](class-03/homework-hotel-reports.md) | `hotel-reports` |
 | 4 | [Car workshop job cards](class-04/homework-car-workshop-job-cards.md) | `workshop-jobs` |
 | 5 | [Meeting room bookings](class-05/homework-meeting-room-bookings.md) | `room-bookings` |
+| 1 to 5 | [Homework 6, combined: City bike rentals](homework-06-combined/homework-bike-rentals.md) | `bike-rentals` |
 
 ## What's in each folder
 

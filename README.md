@@ -1,26 +1,26 @@
-# Class 5: JavaScript and Node.js for CAP, learner guides
+# Class 6: Actions and functions, learner guides
 
-**Project:** P4 Expense Claims (`expense-claims`) · **Money:** INR · **Tested:** 18 Dec 2026, `@sap/cds` 10.2.3. CAP 10 needs Node.js 22.12 or newer (Node.js 24 recommended).
+**Project:** P4 Expense Claims (`expense-claims`) · **Money:** INR · **Tested:** 19 Dec 2026, `@sap/cds` 10.2.3. CAP 10 needs Node.js 22.12 or newer (Node.js 24 recommended).
 
-**Today's big idea: check with annotations, act with code.**
+**Today's big idea: a status is not a field you edit. It changes only through business steps (actions).**
 
 Work through the guides in order. Each one ends with a link to the next.
 
 | Topic | Guide |
 | --- | --- |
-| 0 | [Set up the starter project](00-setup.md) |
-| 1 | [The pain, and what annotations can fix](01-the-pain-and-assert.md) |
-| 2 | [Just enough JavaScript](02-just-enough-javascript.md) |
-| 3 | [Node.js, npm and `package.json`](03-node-npm-package-json.md) |
-| 4 | [Our first event handler, numbering new claims](04-first-event-handler.md) |
-| 5 | [`before`, `on`, `after` and the `req` object](05-before-on-after-req.md) |
-| 6 | [Saying no with `req.reject` and `req.error`](06-reject-and-error.md) |
-| 7 | [Asking the database, `async`/`await` and `SELECT`](07-async-await-select.md) |
-| 8 | [Acting after the save, tell the manager](08-tell-the-manager.md) |
-| 9 | [Code that fills in values, submit date and total](09-submit-date-and-total.md) |
-| 10 | [Drafts, when do our handlers run?](10-drafts.md) |
-| 11 | [Homework](11-homework.md) |
+| 0 | [The starter project (end of Class 5, Topic 8)](00-starter-project.md) |
+| 1 | [Recap, the handlers we built in Class 5](01-recap-handlers.md) |
+| 2 | [Code that fills in values, submit date and total](02-submit-date-and-total.md) |
+| 3 | [The pain, approving a claim with PATCH](03-the-pain-approve-by-patch.md) |
+| 4 | [CRUD, actions and functions](04-crud-actions-functions.md) |
+| 5 | [Our first action, approve()](05-first-action-approve.md) |
+| 6 | [An action with a parameter, reject(reason)](06-reject-with-reason.md) |
+| 7 | [Submit as an action, and lock the status](07-submit-action-lock-status.md) |
+| 8 | [A function, remainingLimit()](08-function-remaining-limit.md) |
+| 9 | [Buttons in Fiori, Submit, Approve, Reject](09-fiori-buttons.md) |
+| 10 | [Show a button only when it makes sense](10-buttons-when-they-make-sense.md) |
+| 11 | [One hole left, who is clicking? (teaser for Class 7)](11-who-is-clicking.md) |
 
-**Start here:** [Topic 0: Set up the starter project](00-setup.md)
+**Start here:** [Topic 0: The starter project (end of Class 5, Topic 8)](00-starter-project.md)
 
-> The full code of `srv/claim-service.js` is shown at the end of Topics 6, 7, 9 and 10. If something breaks, compare your file with the latest one.
+> The full code of `srv/claim-service.js` is shown at the end of Topics 2, 5, 6, 7 and 8. If something breaks, compare your file with the latest one.

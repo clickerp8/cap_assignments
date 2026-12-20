@@ -375,4 +375,4 @@ Almost word for word what you wrote in CDS. Three things to notice:
 
 ---
 
-Next: [Part 4](class-03-part-4-learner.md): More views: by month, top products, joins and calculated fields (Concept 5).
+Next: [Part 4](part-4-learner.md): More views: by month, top products, joins and calculated fields (Concept 5).

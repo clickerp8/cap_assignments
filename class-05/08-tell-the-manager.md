@@ -1,6 +1,6 @@
 # Class 5, Topic 8: Acting after the save, tell the manager
 
-[← Topic 7: Asking the database, `async`/`await` and `SELECT`](07-async-await-select.md) · [All topics](README.md) · [Next: Topic 9: Code that fills in values, submit date and total →](09-submit-date-and-total.md)
+[← Topic 7: Asking the database, `async`/`await` and `SELECT`](07-async-await-select.md) · [All topics](README.md)
 
 
 **New terms**
@@ -101,4 +101,4 @@ Now three checks:
 
 ---
 
-[← Topic 7: Asking the database, `async`/`await` and `SELECT`](07-async-await-select.md) · [All topics](README.md) · [Next: Topic 9: Code that fills in values, submit date and total →](09-submit-date-and-total.md)
+[← Topic 7: Asking the database, `async`/`await` and `SELECT`](07-async-await-select.md) · [All topics](README.md)

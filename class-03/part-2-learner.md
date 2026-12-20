@@ -455,4 +455,4 @@ Send `GET {{report}}/` now: the service document of the new service lists Custom
 
 ---
 
-Next: [Part 3](class-03-part-3-learner.md): Choose columns, and a view with totals (Concepts 3 and 4).
+Next: [Part 3](part-3-learner.md): Choose columns, and a view with totals (Concepts 3 and 4).

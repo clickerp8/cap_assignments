@@ -301,4 +301,4 @@ Click **Send Request** above request 0.
 
 ---
 
-Next: [Part 2](class-03-part-2-learner.md): OData fundamentals, query options and a second service (Step 6, Concepts 1 and 2).
+Next: [Part 2](part-2-learner.md): OData fundamentals, query options and a second service (Step 6, Concepts 1 and 2).

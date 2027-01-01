@@ -1,0 +1,5 @@
+code;name;rate;maxGuests
+STD;Standard;2500;2
+DLX;Deluxe;4000;2
+FAM;Family;5500;4
+STE;Suite;8000;3

@@ -9,6 +9,7 @@ Each class has its own folder. Work through the files in order.
 | 3 | Reports for the manager: services, views, OData | `sales-reports` | [class-03](class-03/) |
 | 4 | A Fiori app, with draft | `helpdesk`; weekday homework for Classes 3 and 4 | [class-04](class-04/) |
 | 5 | JavaScript and Node.js for CAP | P4 Expense Claims (`expense-claims`) | [class-05](class-05/) |
+| 6 | Actions and functions | Hotel bookings (`hotel-bookings`) | [class-06](class-06/) |
 
 ## What's in each folder
 
@@ -17,3 +18,4 @@ Each class has its own folder. Work through the files in order.
 - **class-03:** [Part 1](class-03/part-1-learner.md) · [Part 2](class-03/part-2-learner.md) · [Part 3](class-03/part-3-learner.md) · [Part 4](class-03/part-4-learner.md)
 - **class-04:** [Part 1](class-04/part-1-fresh-project.md) · [Part 2](class-04/part-2-generate-the-fiori-app.md) · [Part 3](class-04/part-3-list-page.md) · [Part 4](class-04/part-4-object-page.md) · [Part 5](class-04/part-5-labels-and-colours.md) · [Part 6](class-04/part-6-value-help-and-draft.md) · [Weekday homework, Classes 3 and 4](class-04/weekday-homework-classes-3-4.md)
 - **class-05:** [All topics](class-05/README.md)
+- **class-06:** [All topics](class-06/README.md) · [Cheat sheet](class-06/cheat-sheet.md) · [Starter project](class-06/starter/hotel-bookings/)

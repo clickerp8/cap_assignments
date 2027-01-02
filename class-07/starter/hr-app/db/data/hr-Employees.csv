@@ -1,0 +1,8 @@
+ID;name;department;jobTitle;userId;manager_ID
+E001;Asha Kulkarni;HR;HR Officer;asha;
+E002;Vikram Shetty;Sales;Sales Manager;vikram;
+E003;Ravi Kumar;Sales;Sales Executive;ravi;E002
+E004;Sneha Patil;Sales;Sales Executive;sneha;E002
+E005;Latha Nair;IT;IT Manager;latha;
+E006;Imran Shaikh;IT;Developer;imran;E005
+E007;Joseph Mathew;IT;Support Engineer;joseph;E005

@@ -1,0 +1,40 @@
+@server = http://localhost:4004
+@svc = {{server}}/odata/v4/hr
+
+### 1. All employees, with their manager
+GET {{svc}}/Employees?$expand=manager($select=name)
+
+### 2. All salaries
+GET {{svc}}/Salaries
+
+### 3. All leave requests, with the employee's name
+GET {{svc}}/LeaveRequests?$expand=employee($select=name)&$orderby=fromDate
+
+### 4. Approve Ravi's leave (4 to 6 Jan)
+POST {{svc}}/LeaveRequests(d1000000-0000-4000-8000-000000000001)/HRService.approveLeave
+Content-Type: application/json
+
+{}
+
+### 5. Approve it again
+POST {{svc}}/LeaveRequests(d1000000-0000-4000-8000-000000000001)/HRService.approveLeave
+Content-Type: application/json
+
+{}
+
+### 6. Reject Imran's leave (7 to 8 Jan)
+POST {{svc}}/LeaveRequests(d1000000-0000-4000-8000-000000000003)/HRService.rejectLeave
+Content-Type: application/json
+
+{}
+
+### 7. A new leave request for Joseph
+POST {{svc}}/LeaveRequests
+Content-Type: application/json
+
+{
+  "employee_ID": "E007",
+  "fromDate": "2027-02-01",
+  "toDate": "2027-02-02",
+  "reason": "Bank work"
+}
